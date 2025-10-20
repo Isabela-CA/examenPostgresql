@@ -1,0 +1,1 @@
+se creo una BD sobre venta de peliculas, las tablas que se crearon fueron director, categoria de peliculas, cliente, peliculas, pagos... fueron entre 8 y 9 tablas creaday con insercion de dato de esntre 10 y 15 datos
